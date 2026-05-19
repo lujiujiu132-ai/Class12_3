@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Quest: Multiplayer Platformer",
+  "description": "A competitive multiplayer platformer where players compete to collect food and avoid bombs in a time-limited arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
